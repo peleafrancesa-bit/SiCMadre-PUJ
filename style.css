@@ -1,0 +1,146 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    color: #222;
+}
+
+header{
+    min-height:80vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    background:#f5f7fa;
+}
+
+h1 {
+    font-size: 4rem;
+    margin-bottom: 10px;
+}
+
+p {
+    max-width: 700px;
+    font-size: 1.2rem;
+}
+
+section {
+    padding: 80px;
+}
+
+img {
+    width: 600px;
+    max-width: 90%;
+    margin-top: 30px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 60px;
+
+    background:white;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+
+    list-style:none;
+}
+
+.logo{
+    font-size:1.5rem;
+    font-weight:bold;
+}
+
+button{
+    margin-top:20px;
+
+    padding:15px 30px;
+
+    border:none;
+
+    font-size:1rem;
+
+    cursor:pointer;
+
+    border-radius:10px;
+}
+
+.hero-logo{
+    width:180px;
+    margin-bottom:20px;
+}
+
+.hero-subtitle{
+    max-width:700px;
+    font-size:1.2rem;
+    opacity:0.8;
+}
+
+.research-cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+
+    margin-top:40px;
+}
+
+.card{
+    background:white;
+
+    padding:30px;
+
+    width:250px;
+
+    border-radius:15px;
+
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+
+    transition:0.3s;
+
+    flex: 1 1 250px;
+
+    width: 100%;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    margin:0;
+}
+
+@media (max-width: 768px){
+
+    nav{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul{
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0;
+    }
+
+    h1{
+        font-size: 2.5rem;
+    }
+
+    section{
+        padding: 40px 20px;
+    }
+
+    .hero-logo{
+        width: 120px;
+    }
+
+}
